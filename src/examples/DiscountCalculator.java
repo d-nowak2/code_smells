@@ -7,6 +7,6 @@ public class DiscountCalculator {
     }
 
     private double applyNoDiscount(double price) {
-        return price;
+        return price + 10.00;
     }
 }
